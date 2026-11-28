@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [FCC Approves SpaceX Plan for AI Data Centers in Space](https://aiknowledgebysk.blogspot.com/2026/11/spacex-ai-data-centers-in-space-fcc-approval.html)
 - [OpenAI Private Inference: AI That Can't See Your Data](https://aiknowledgebysk.blogspot.com/2026/11/openai-private-inference-ai-privacy.html)
 - [iQOO 16 India Launch: Price, Specs, and What to Expect](https://aiknowledgebysk.blogspot.com/2026/11/iqoo-16-india-launch-price-specifications.html)
 - [Liquid AI d1.3-Ultra Tops Decision Model Rankings](https://aiknowledgebysk.blogspot.com/2026/11/liquid-ai-d1-3-ultra-decision-model.html)
