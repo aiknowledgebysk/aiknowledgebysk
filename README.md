@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [iQOO 16 India Launch: Price, Specs, and What to Expect](https://aiknowledgebysk.blogspot.com/2026/11/iqoo-16-india-launch-price-specifications.html)
 - [Liquid AI d1.3-Ultra Tops Decision Model Rankings](https://aiknowledgebysk.blogspot.com/2026/11/liquid-ai-d1-3-ultra-decision-model.html)
 - [Dolphin AI Film Studio: India's AI Turns Scripts Into Films](https://aiknowledgebysk.blogspot.com/2026/11/dolphin-ai-film-studio-eloelo-iffi-2026.html)
 - [Motorola Signature 27 India Launch Dec 9: Price, Specs](https://aiknowledgebysk.blogspot.com/2026/11/motorola-signature-27-india-launch-december-9.html)
