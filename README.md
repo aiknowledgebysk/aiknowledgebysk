@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-
+- [BharatGen Patram 1.5: AI That Reads Indian Documents](https://aiknowledgebysk.blogspot.com/2026/11/bharatgen-patram-1-5-ai-indian-documents.html)
 - [Aheesa Prabha: India's Own Fibre Broadband Platform](https://aiknowledgebysk.blogspot.com/2026/11/aheesa-prabha-india-fibre-broadband-platform.html)
 - [FCC Approves SpaceX Plan for AI Data Centers in Space](https://aiknowledgebysk.blogspot.com/2026/11/spacex-ai-data-centers-in-space-fcc-approval.html)
 - [OpenAI Private Inference: AI That Can't See Your Data](https://aiknowledgebysk.blogspot.com/2026/11/openai-private-inference-ai-privacy.html)
