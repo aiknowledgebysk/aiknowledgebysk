@@ -9,6 +9,11 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [NVIDIA Nemotron 4: Open AI Models Built for AI Agents](https://aiknowledgebysk.blogspot.com/2026/12/nvidia-nemotron-4-open-ai-models-agents.html)
+- [Xiaomi 18 Pro India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-18-pro-india-launch-confirmed-2027.html)
+- [Mistral Clipstral: Search Photos and Videos With Words](https://aiknowledgebysk.blogspot.com/2026/12/mistral-clipstral-ai-photo-video-search.html)
+- [Instagram for TV Comes to India: Reels on the Big Screen](https://aiknowledgebysk.blogspot.com/2026/12/instagram-for-tv-india-reels-big-screen.html)
+- [Anthropic Delays Its Next AI Model for Safety](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-delays-next-ai-model-safety.html)
 - [OpenAI and Anthropic Race to Embed AI Engineers](https://aiknowledgebysk.blogspot.com/2026/11/openai-anthropic-forward-deployed-engineers-race.html)
 - [Nothing Ear (note): AI Earbuds That Take Meeting Notes](https://aiknowledgebysk.blogspot.com/2026/11/nothing-ear-note-ai-earbuds-december-8-launch.html)
 - [CARS24 Unveils 32 AI Systems at Frontier '26](https://aiknowledgebysk.blogspot.com/2026/11/cars24-unveils-32-ai-systems-frontier-26.html)
