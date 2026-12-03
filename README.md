@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [iQOO 16s India Launch Confirmed: Under Rs 75,000](https://aiknowledgebysk.blogspot.com/2026/12/iqoo-16s-india-launch-price-specifications.html)
 - [NVIDIA Nemotron 4: Open AI Models Built for AI Agents](https://aiknowledgebysk.blogspot.com/2026/12/nvidia-nemotron-4-open-ai-models-agents.html)
 - [Xiaomi 18 Pro India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-18-pro-india-launch-confirmed-2027.html)
 - [Mistral Clipstral: Search Photos and Videos With Words](https://aiknowledgebysk.blogspot.com/2026/12/mistral-clipstral-ai-photo-video-search.html)
