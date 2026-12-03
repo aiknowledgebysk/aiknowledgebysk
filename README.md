@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Anthropic to Open AI Lab in India by Early 2027](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-ai-lab-india-early-2027.html)
 - [iQOO 16s India Launch Confirmed: Under Rs 75,000](https://aiknowledgebysk.blogspot.com/2026/12/iqoo-16s-india-launch-price-specifications.html)
 - [Google Gemini 4 Live: AI Voice Replies in 0.39 Seconds](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-4-live-ai-voice-model.html)
 - [Tesla Scraps AI4.5 Chip Over Memory Problems](https://aiknowledgebysk.blogspot.com/2026/12/tesla-scraps-ai4-5-chip-memory-bandwidth-issues.html)
