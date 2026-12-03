@@ -10,6 +10,14 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 - [iQOO 16s India Launch Confirmed: Under Rs 75,000](https://aiknowledgebysk.blogspot.com/2026/12/iqoo-16s-india-launch-price-specifications.html)
+- [Google Gemini 4 Live: AI Voice Replies in 0.39 Seconds](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-4-live-ai-voice-model.html)
+- [Tesla Scraps AI4.5 Chip Over Memory Problems](https://aiknowledgebysk.blogspot.com/2026/12/tesla-scraps-ai4-5-chip-memory-bandwidth-issues.html)
+- [Google DeepMind CodeMender: AI That Fixes Security Bugs](https://aiknowledgebysk.blogspot.com/2026/12/google-deepmind-codemender-ai-fixes-security-bugs.html)
+- [NVIDIA Kyber Galaxy: AI Data Centres in Orbit With SpaceX](https://aiknowledgebysk.blogspot.com/2026/12/nvidia-kyber-galaxy-ai-data-centres-orbit.html)
+- [Apple (RED) Collection Launched in India: Price, Products](https://aiknowledgebysk.blogspot.com/2026/12/apple-red-collection-launched-india-price-products.html)
+- [Apple Siri AI Gets Live News From BBC, CNN, AP](https://aiknowledgebysk.blogspot.com/2026/12/apple-siri-ai-news-partners.html)
+- [Samsung Galaxy Book6 Launched in India at Rs 74,990](https://aiknowledgebysk.blogspot.com/2026/12/samsung-galaxy-book6-launched-india-rs-74990.html)
+- [Amazon Ergo: Open AI Model for Coding Agents](https://aiknowledgebysk.blogspot.com/2026/12/amazon-ergo-open-weight-ai-model-coding-agents.html)
 - [NVIDIA Nemotron 4: Open AI Models Built for AI Agents](https://aiknowledgebysk.blogspot.com/2026/12/nvidia-nemotron-4-open-ai-models-agents.html)
 - [Xiaomi 18 Pro India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-18-pro-india-launch-confirmed-2027.html)
 - [Mistral Clipstral: Search Photos and Videos With Words](https://aiknowledgebysk.blogspot.com/2026/12/mistral-clipstral-ai-photo-video-search.html)
