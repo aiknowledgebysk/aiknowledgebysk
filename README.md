@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Google MedGemma 2: Open AI Model for Healthcare](https://aiknowledgebysk.blogspot.com/2026/12/google-medgemma-2-open-ai-model-healthcare.html)
 - [Huawei Maimang 50 Launched With Kirin 8020 Chip](https://aiknowledgebysk.blogspot.com/2026/12/huawei-maimang-50-launched-kirin-8020-chip.html)
 - [MiniMax M4: 2.74T AI Model Built for Non-Nvidia Chips](https://aiknowledgebysk.blogspot.com/2026/12/minimax-m4-ai-model-2-74-trillion-parameters.html)
 - [Anthropic to Open AI Lab in India by Early 2027](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-ai-lab-india-early-2027.html)
