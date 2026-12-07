@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Amazon FAR-1: The AI Brain Running 500 Robots](https://aiknowledgebysk.blogspot.com/2026/12/amazon-far-1-ai-model-500-robots.html)
 - [Qwen4-35B-A3B: Alibaba's Open AI Model That Runs on Your PC](https://aiknowledgebysk.blogspot.com/2026/12/qwen4-35b-a3b-alibaba-open-ai-model-runs-on-pc.html)
 - [Lava Bold N4 5G and Bold N4 Pro India Launch Dec 9](https://aiknowledgebysk.blogspot.com/2026/12/lava-bold-n4-5g-bold-n4-pro-india-launch-dec-9.html)
 - [Google MedGemma 2: Open AI Model for Healthcare](https://aiknowledgebysk.blogspot.com/2026/12/google-medgemma-2-open-ai-model-healthcare.html)
