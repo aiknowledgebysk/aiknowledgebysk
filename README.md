@@ -9,7 +9,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-- [Realme 17 Ultra India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/realme-17-ultra-india-launch-confirmed.html)
+- [Google Gemini Agent Goes Global With Claude, OpenAI](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-agent-global-claude-openai.html)
+- - [Realme 17 Ultra India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/realme-17-ultra-india-launch-confirmed.html)
 - [Amazon FAR-1: The AI Brain Running 500 Robots](https://aiknowledgebysk.blogspot.com/2026/12/amazon-far-1-ai-model-500-robots.html)
 - [Qwen4-35B-A3B: Alibaba's Open AI Model That Runs on Your PC](https://aiknowledgebysk.blogspot.com/2026/12/qwen4-35b-a3b-alibaba-open-ai-model-runs-on-pc.html)
 - [Lava Bold N4 5G and Bold N4 Pro India Launch Dec 9](https://aiknowledgebysk.blogspot.com/2026/12/lava-bold-n4-5g-bold-n4-pro-india-launch-dec-9.html)
