@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Xiaomi AI Glasses Pro Launches Today With 4K Camera](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-ai-glasses-pro-launch-4k-camera-eye-tracking.html)
 - [Google Gemini Agent Goes Global With Claude, OpenAI](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-agent-global-claude-openai.html)
 - [Realme 17 Ultra India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/realme-17-ultra-india-launch-confirmed.html)
 - [Amazon FAR-1: The AI Brain Running 500 Robots](https://aiknowledgebysk.blogspot.com/2026/12/amazon-far-1-ai-model-500-robots.html)
