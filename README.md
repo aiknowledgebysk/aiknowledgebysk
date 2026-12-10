@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Midjourney V9 Is Here: Live Previews and 4K Upscaling](https://aiknowledgebysk.blogspot.com/2026/12/midjourney-v9-live-preview-4k-upscaler-thinking-mode.html)
 - [Xiaomi AI Glasses Pro Launches Today With 4K Camera](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-ai-glasses-pro-launch-4k-camera-eye-tracking.html)
 - [Google Gemini Agent Goes Global With Claude, OpenAI](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-agent-global-claude-openai.html)
 - [Realme 17 Ultra India Launch Confirmed for 2027](https://aiknowledgebysk.blogspot.com/2026/12/realme-17-ultra-india-launch-confirmed.html)
