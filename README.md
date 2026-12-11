@@ -9,7 +9,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-- [HP Amplify 2026: ElitePad G2i, EliteBook X G3i, Wolf for AI](https://aiknowledgebysk.blogspot.com/2026/12/hp-amplify-2026-elitepad-g2i-elitebook-x-g3i.html)
+- [AlphaFold Kinome: AI Maps the Hidden Wiring of Cells](https://aiknowledgebysk.blogspot.com/2026/12/alphafold-kinome-ai-cell-signalling.html)
+ - [HP Amplify 2026: ElitePad G2i, EliteBook X G3i, Wolf for AI](https://aiknowledgebysk.blogspot.com/2026/12/hp-amplify-2026-elitepad-g2i-elitebook-x-g3i.html)
 - [Midjourney V9 Is Here: Live Previews and 4K Upscaling](https://aiknowledgebysk.blogspot.com/2026/12/midjourney-v9-live-preview-4k-upscaler-thinking-mode.html)
 - [Xiaomi AI Glasses Pro Launches Today With 4K Camera](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-ai-glasses-pro-launch-4k-camera-eye-tracking.html)
 - [Google Gemini Agent Goes Global With Claude, OpenAI](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-agent-global-claude-openai.html)
