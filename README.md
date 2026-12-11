@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Gemini Transcribe 1 Turns 8 Hours of Audio Into Text](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-transcribe-1-live-1-speech-to-text.html)
 - [Huawei Pura X Max Goes Global With Wide Foldable Design](https://aiknowledgebysk.blogspot.com/2026/12/huawei-pura-x-max-global-launch-wide-foldable.html)
 - [AlphaFold Kinome: AI Maps the Hidden Wiring of Cells](https://aiknowledgebysk.blogspot.com/2026/12/alphafold-kinome-ai-cell-signalling.html)
  - [HP Amplify 2026: ElitePad G2i, EliteBook X G3i, Wolf for AI](https://aiknowledgebysk.blogspot.com/2026/12/hp-amplify-2026-elitepad-g2i-elitebook-x-g3i.html)
