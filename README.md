@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [OnePlus Turbo 7 Pro: Snapdragon 8 Gen 5, 185Hz Display](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-turbo-7-pro-snapdragon-8-gen-5.html)
 - [Anthropic Model 7: AI Risk Rating Now 'Uncertain'](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-model-7-ai-risk-uncertain.html)
 - [Itel A300x Unveiled: 90Hz Display, 5,000mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/itel-a300x-unveiled-90hz-display-5000mah-battery.html)
 - [GPT-6.3 Astra Is Here: OpenAI's Flagship AI Model](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-6-3-astra-ai-model.html)
