@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Itel A300x Unveiled: 90Hz Display, 5,000mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/itel-a300x-unveiled-90hz-display-5000mah-battery.html)
 - [GPT-6.3 Astra Is Here: OpenAI's Flagship AI Model](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-6-3-astra-ai-model.html)
 - [Adobe for Muse: Photoshop and Acrobat Inside Meta AI](https://aiknowledgebysk.blogspot.com/2026/12/adobe-for-muse-photoshop-acrobat-meta-ai.html)
 - [Vivo V80 FE India Launch Dec 17: ZEISS Cameras, 7,000mAh](https://aiknowledgebysk.blogspot.com/2026/12/vivo-v80-fe-india-launch-december-17.html)
