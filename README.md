@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Meta Blocks Instinct AI on WhatsApp in India From Dec 14](https://aiknowledgebysk.blogspot.com/2026/12/meta-blocks-instinct-ai-whatsapp-india-december-14.html)
 - [WhatsApp SIM Binding in India Starts January 1, 2027](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-sim-binding-india-january-1-2027.html)
 - [Meta PSIVal: Best Personal AI Agent Passes Only 27.6%](https://aiknowledgebysk.blogspot.com/2026/12/meta-psival-personal-ai-agent-benchmark.html)
 - [Claude Duet Launches in 153 Countries: Proactive AI Agent](https://aiknowledgebysk.blogspot.com/2026/12/claude-duet-launch-153-countries-proactive-ai-agent.html)
