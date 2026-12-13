@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [WhatsApp SIM Binding in India Starts January 1, 2027](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-sim-binding-india-january-1-2027.html)
 - [Meta PSIVal: Best Personal AI Agent Passes Only 27.6%](https://aiknowledgebysk.blogspot.com/2026/12/meta-psival-personal-ai-agent-benchmark.html)
 - [Claude Duet Launches in 153 Countries: Proactive AI Agent](https://aiknowledgebysk.blogspot.com/2026/12/claude-duet-launch-153-countries-proactive-ai-agent.html)
 - [OnePlus Turbo 7 Pro: Snapdragon 8 Gen 5, 185Hz Display](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-turbo-7-pro-snapdragon-8-gen-5.html)
