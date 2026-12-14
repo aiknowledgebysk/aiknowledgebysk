@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Anthropic Survey: 490,074 Claude Users Want Safer AI](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-survey-claude-users-want-safer-ai.html)
 - [Australia Cyberattacks: PM Wants Humans in Control of AI](https://aiknowledgebysk.blogspot.com/2026/12/australia-cyberattacks-ai-human-control.html)
 - [GitHub Copilot Decision Models: Yes/No AI Answers](https://aiknowledgebysk.blogspot.com/2026/12/github-copilot-decision-models.html)
 - [Cloudflare 1.1.1.1 DNS to Stop in Belgium Jan 2](https://aiknowledgebysk.blogspot.com/2026/12/cloudflare-1111-dns-stop-belgium-january-2.html)
@@ -91,3 +92,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - [BharatGen Patram 1.5: AI That Reads Indian Documents](https://aiknowledgebysk.blogspot.com/2026/11/bharatgen-patram-1-5-ai-indian-documents.html)
 - [Aheesa Prabha: India's Own Fibre Broadband Platform](https://aiknowledgebysk.blogspot.com/2026/11/aheesa-prabha-india-fibre-broadband-platform.html)
 - [FCC Approves SpaceX Plan for AI Data Centers in Space](https://aiknowledgebysk.blogspot.com/2026/11/spacex-ai-data-centers-in-space-fcc-approval.html)
+- 
