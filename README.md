@@ -10,7 +10,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
-- [GPT-6 Cyber Finds 146 Firefox Bugs in Three Weeks](https://aiknowledgebysk.blogspot.com/2026/12/mozilla-gpt-6-cyber-firefox-146-bugs.html)
+- [OpenAI AI Claims Riemann Hypothesis Proof in 12 Papers](https://aiknowledgebysk.blogspot.com/2026/12/openai-riemann-hypothesis-proof-abc-schanuel.html)
+  - [GPT-6 Cyber Finds 146 Firefox Bugs in Three Weeks](https://aiknowledgebysk.blogspot.com/2026/12/mozilla-gpt-6-cyber-firefox-146-bugs.html)
 - [Meta Edits Cloud: 10GB Free Storage for Video Projects](https://aiknowledgebysk.blogspot.com/2026/12/meta-edits-cloud-10gb-free-storage-edits-plus.html)
 - [Meta Blocks Instinct AI on WhatsApp in India From Dec 14](https://aiknowledgebysk.blogspot.com/2026/12/meta-blocks-instinct-ai-whatsapp-india-december-14.html)
 - [WhatsApp SIM Binding in India Starts January 1, 2027](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-sim-binding-india-january-1-2027.html)
