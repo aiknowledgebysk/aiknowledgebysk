@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [OpenAI Skydive: ChatGPT Now Controls Your Mac by Voice](https://aiknowledgebysk.blogspot.com/2026/12/openai-skydive-chatgpt-voice-control-mac.html)
 - [Anthropic Survey: 490,074 Claude Users Want Safer AI](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-survey-claude-users-want-safer-ai.html)
 - [Australia Cyberattacks: PM Wants Humans in Control of AI](https://aiknowledgebysk.blogspot.com/2026/12/australia-cyberattacks-ai-human-control.html)
 - [GitHub Copilot Decision Models: Yes/No AI Answers](https://aiknowledgebysk.blogspot.com/2026/12/github-copilot-decision-models.html)
