@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [India's First Rare Earth Magnet Plant Opens in Hyderabad](https://aiknowledgebysk.blogspot.com/2026/12/india-first-rare-earth-magnet-plant-hyderabad.html)
 - [OpenAI Skydive: ChatGPT Now Controls Your Mac by Voice](https://aiknowledgebysk.blogspot.com/2026/12/openai-skydive-chatgpt-voice-control-mac.html)
 - [Anthropic Survey: 490,074 Claude Users Want Safer AI](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-survey-claude-users-want-safer-ai.html)
 - [Australia Cyberattacks: PM Wants Humans in Control of AI](https://aiknowledgebysk.blogspot.com/2026/12/australia-cyberattacks-ai-human-control.html)
@@ -93,4 +94,5 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - [BharatGen Patram 1.5: AI That Reads Indian Documents](https://aiknowledgebysk.blogspot.com/2026/11/bharatgen-patram-1-5-ai-indian-documents.html)
 - [Aheesa Prabha: India's Own Fibre Broadband Platform](https://aiknowledgebysk.blogspot.com/2026/11/aheesa-prabha-india-fibre-broadband-platform.html)
 - [FCC Approves SpaceX Plan for AI Data Centers in Space](https://aiknowledgebysk.blogspot.com/2026/11/spacex-ai-data-centers-in-space-fcc-approval.html)
+- 
 - 
