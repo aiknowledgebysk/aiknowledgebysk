@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Memory Chip Prices to Fall From 2028, Says Omdia](https://aiknowledgebysk.blogspot.com/2026/12/memory-chip-prices-fall-2028-omdia-dram.html)
 - [DeepSeek V4.1 Flash 1214: Open AI Model Gets Computer Use](https://aiknowledgebysk.blogspot.com/2026/12/deepseek-v4-1-flash-1214-open-ai-model.html)
 - [India's First Rare Earth Magnet Plant Opens in Hyderabad](https://aiknowledgebysk.blogspot.com/2026/12/india-first-rare-earth-magnet-plant-hyderabad.html)
 - [OpenAI Skydive: ChatGPT Now Controls Your Mac by Voice](https://aiknowledgebysk.blogspot.com/2026/12/openai-skydive-chatgpt-voice-control-mac.html)
@@ -95,5 +96,6 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - [BharatGen Patram 1.5: AI That Reads Indian Documents](https://aiknowledgebysk.blogspot.com/2026/11/bharatgen-patram-1-5-ai-indian-documents.html)
 - [Aheesa Prabha: India's Own Fibre Broadband Platform](https://aiknowledgebysk.blogspot.com/2026/11/aheesa-prabha-india-fibre-broadband-platform.html)
 - [FCC Approves SpaceX Plan for AI Data Centers in Space](https://aiknowledgebysk.blogspot.com/2026/11/spacex-ai-data-centers-in-space-fcc-approval.html)
+- 
 - 
 - 
