@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Xiaomi HyperOS 4 India Rollout Starts With 17 Ultra](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-hyperos-4-india-rollout-17-ultra.html)
 - [Google Lyria 4: AI Music Model That Edits Like a Studio](https://aiknowledgebysk.blogspot.com/2026/12/google-lyria-4-ai-music-model.html)
 - [Cloudflare Signs $8.6 Billion AI Deal for CPU Servers](https://aiknowledgebysk.blogspot.com/2026/12/cloudflare-86-billion-ai-deal-cpu-servers.html)
 - [Memory Chip Prices to Fall From 2028, Says Omdia](https://aiknowledgebysk.blogspot.com/2026/12/memory-chip-prices-fall-2028-omdia-dram.html)
