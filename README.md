@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [PixVerse V7: 60-Second AI Video With Native Audio](https://aiknowledgebysk.blogspot.com/2026/12/pixverse-v7-60-second-ai-video-native-audio.html)
 - [Xiaomi HyperOS 4 India Rollout Starts With 17 Ultra](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-hyperos-4-india-rollout-17-ultra.html)
 - [Google Lyria 4: AI Music Model That Edits Like a Studio](https://aiknowledgebysk.blogspot.com/2026/12/google-lyria-4-ai-music-model.html)
 - [Cloudflare Signs $8.6 Billion AI Deal for CPU Servers](https://aiknowledgebysk.blogspot.com/2026/12/cloudflare-86-billion-ai-deal-cpu-servers.html)
