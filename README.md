@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Google Lyria 4: AI Music Model That Edits Like a Studio](https://aiknowledgebysk.blogspot.com/2026/12/google-lyria-4-ai-music-model.html)
 - [Cloudflare Signs $8.6 Billion AI Deal for CPU Servers](https://aiknowledgebysk.blogspot.com/2026/12/cloudflare-86-billion-ai-deal-cpu-servers.html)
 - [Memory Chip Prices to Fall From 2028, Says Omdia](https://aiknowledgebysk.blogspot.com/2026/12/memory-chip-prices-fall-2028-omdia-dram.html)
 - [DeepSeek V4.1 Flash 1214: Open AI Model Gets Computer Use](https://aiknowledgebysk.blogspot.com/2026/12/deepseek-v4-1-flash-1214-open-ai-model.html)
@@ -100,3 +101,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - 
+- [Google Lyria 4: AI Music Model That Edits Like 
