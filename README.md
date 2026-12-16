@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Meta Muse AI Agent Launches in India: Price, Features](https://aiknowledgebysk.blogspot.com/2026/12/meta-muse-ai-agent-launches-india.html)
 - [Redmi Note 18 Pro Series Launch Dec 22: 10,000mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/redmi-note-18-pro-series-launch-december-22.html)
 - [PixVerse V7: 60-Second AI Video With Native Audio](https://aiknowledgebysk.blogspot.com/2026/12/pixverse-v7-60-second-ai-video-native-audio.html)
 - [Xiaomi HyperOS 4 India Rollout Starts With 17 Ultra](https://aiknowledgebysk.blogspot.com/2026/12/xiaomi-hyperos-4-india-rollout-17-ultra.html)
