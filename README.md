@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Gemini Live Duplex 1: AI That Talks and Listens](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-live-duplex-1-ai-voice-model.html)
 - [Mappls World: MapmyIndia's 3D AI Map of Earth](https://aiknowledgebysk.blogspot.com/2026/12/mappls-world-mapmyindia-3d-ai-map.html)
 - [Gemini Titanium: Google's AI Model for Cyber Defense](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-titanium-cybersecurity-model.html)
 - [Meta Muse AI Agent Launches in India: Price, Features](https://aiknowledgebysk.blogspot.com/2026/12/meta-muse-ai-agent-launches-india.html)
