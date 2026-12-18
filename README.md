@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Mistral 5 Nano and Flash: Open AI Models Launch](https://aiknowledgebysk.blogspot.com/2026/12/mistral-5-nano-flash-open-weight-ai-models.html)
 - [Samsung UFS 5.0: Phone Storage Twice as Fast](https://aiknowledgebysk.blogspot.com/2026/12/samsung-ufs-5-0-phone-storage-twice-as-fast.html)
 - [Apple Self Service Repair Launches in India](https://aiknowledgebysk.blogspot.com/2026/12/apple-self-service-repair-india-launch.html)
 - [Gemini Live Duplex 1: AI That Talks and Listens](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-live-duplex-1-ai-voice-model.html)
