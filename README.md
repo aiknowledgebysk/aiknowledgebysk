@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Huawei AI Chips: 2 Million Target for 2027](https://aiknowledgebysk.blogspot.com/2026/12/huawei-ai-chips-2-million-target-2027.html)
 - [Mistral 5 Nano and Flash: Open AI Models Launch](https://aiknowledgebysk.blogspot.com/2026/12/mistral-5-nano-flash-open-weight-ai-models.html)
 - [Samsung UFS 5.0: Phone Storage Twice as Fast](https://aiknowledgebysk.blogspot.com/2026/12/samsung-ufs-5-0-phone-storage-twice-as-fast.html)
 - [Apple Self Service Repair Launches in India](https://aiknowledgebysk.blogspot.com/2026/12/apple-self-service-repair-india-launch.html)
