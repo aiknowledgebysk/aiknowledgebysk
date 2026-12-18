@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [OnePlus Turbo 7: 10,000mAh Battery Phone Launched](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-turbo-7-10000mah-battery-launched.html)
 - [Claude Conjectures: $100M to Test AI Biology Ideas](https://aiknowledgebysk.blogspot.com/2026/12/claude-conjectures-anthropic-100-million-biology-grants.html)
 - [Huawei AI Chips: 2 Million Target for 2027](https://aiknowledgebysk.blogspot.com/2026/12/huawei-ai-chips-2-million-target-2027.html)
 - [Mistral 5 Nano and Flash: Open AI Models Launch](https://aiknowledgebysk.blogspot.com/2026/12/mistral-5-nano-flash-open-weight-ai-models.html)
