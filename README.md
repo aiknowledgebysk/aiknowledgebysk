@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Gemini Helium: Google's Faster AI Model Is Here](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-helium-ai-model.html)
 - [Oppo Reno 17 India Launch Teased: Cat Design, Specs](https://aiknowledgebysk.blogspot.com/2026/12/oppo-reno-17-india-launch-teased.html)
 - [GPT-Live-1.2: ChatGPT Can See, Listen and Talk Live](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-live-1-2-full-duplex-video.html)
 - [Claude Quick Write: Talk, and Claude Types for You](https://aiknowledgebysk.blogspot.com/2026/12/claude-quick-write-voice-dictation.html)
