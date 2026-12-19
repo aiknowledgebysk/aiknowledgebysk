@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [GPT-Live-1.2: ChatGPT Can See, Listen and Talk Live](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-live-1-2-full-duplex-video.html)
 - [Claude Quick Write: Talk, and Claude Types for You](https://aiknowledgebysk.blogspot.com/2026/12/claude-quick-write-voice-dictation.html)
 - [OnePlus Turbo 7: 10,000mAh Battery Phone Launched](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-turbo-7-10000mah-battery-launched.html)
 - [Claude Conjectures: $100M to Test AI Biology Ideas](https://aiknowledgebysk.blogspot.com/2026/12/claude-conjectures-anthropic-100-million-biology-grants.html)
