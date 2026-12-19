@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Vivo Y32 5G India Launch: 8,000mAh Battery, Price](https://aiknowledgebysk.blogspot.com/2026/12/vivo-y32-5g-india-launch-8000mah-battery-price.html)
 - [Oppo A7 Ultra Launch Dec 24: 12,000mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/oppo-a7-ultra-launch-december-24-12000mah-battery.html)
 - [Gemini Helium: Google's Faster AI Model Is Here](https://aiknowledgebysk.blogspot.com/2026/12/google-gemini-helium-ai-model.html)
 - [Oppo Reno 17 India Launch Teased: Cat Design, Specs](https://aiknowledgebysk.blogspot.com/2026/12/oppo-reno-17-india-launch-teased.html)
