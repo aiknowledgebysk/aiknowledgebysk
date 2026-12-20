@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Claude Pretraining Block: Anthropic Limits AI Research](https://aiknowledgebysk.blogspot.com/2026/12/claude-pretraining-block.html)
 - [Nothing Phone 4a Price in India Rises Rs 2,000](https://aiknowledgebysk.blogspot.com/2026/12/nothing-phone-4a-price-in-india-hike-december-23.html)
 - [Muse Glimmer 1.5: Meta's 30B AI Runs on Your PC](https://aiknowledgebysk.blogspot.com/2026/12/meta-muse-glimmer-1-5-open-ai-model.html)
 - [Vivo Y32 5G India Launch: 8,000mAh Battery, Price](https://aiknowledgebysk.blogspot.com/2026/12/vivo-y32-5g-india-launch-8000mah-battery-price.html)
