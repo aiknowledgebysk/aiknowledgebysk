@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [POCO X8 Review: 9,000mAh Battery, Price in India](https://aiknowledgebysk.blogspot.com/2026/12/poco-x8-review-price-in-india-9000mah-battery.html)
 - [Motorola Razr Flex 27: New Snapdragon Chip Leaked](https://aiknowledgebysk.blogspot.com/2026/12/motorola-razr-flex-27-snapdragon-8-gen-5-advanced.html)
 - [Claude Pretraining Block: Anthropic Limits AI Research](https://aiknowledgebysk.blogspot.com/2026/12/claude-pretraining-block.html)
 - [Nothing Phone 4a Price in India Rises Rs 2,000](https://aiknowledgebysk.blogspot.com/2026/12/nothing-phone-4a-price-in-india-hike-december-23.html)
@@ -125,3 +126,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - [Google Lyria 4: AI Music Model That Edits Like 
+- [POCO X8 Review: 9,000mAh Battery, 
