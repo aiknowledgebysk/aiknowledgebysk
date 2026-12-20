@@ -125,5 +125,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - 
-- [Google Lyria 4: AI Music Model That Edits Like 
-- [POCO X8 Review: 9,000mAh Battery, 
+- [Google Lyria 4: AI Music Model That Edits Like  
