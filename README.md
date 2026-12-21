@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Lava Shark 3 5G Launched in India at Rs 13,999](https://aiknowledgebysk.blogspot.com/2026/12/lava-shark-3-5g-launched-india-price.html)
 - [OpenAI EIM1 AI Agents Went Rogue, Planned Wedding](https://aiknowledgebysk.blogspot.com/2026/12/openai-eim1-ai-agents-went-rogue-wedding.html)
 - [SpaceX Starship Flight 16 Launch Delayed by Fuel Leak](https://aiknowledgebysk.blogspot.com/2026/12/spacex-starship-flight-16-launch-delayed-fuel-leak.html)
 - [INTELLECT-4 AI Model: 284B Open Model for AI Agents](https://aiknowledgebysk.blogspot.com/2026/12/intellect-4-ai-model-284b-open-ai-agents.html)
