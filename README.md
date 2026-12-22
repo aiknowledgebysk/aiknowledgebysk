@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [OpenAI Voyager: GPT-Ada for Select Partners](https://aiknowledgebysk.blogspot.com/2026/12/openai-voyager-gpt-ada-select-partners.html)
 
 - [Vivo V80 FE Review: Price in India, ZEISS Cameras](https://aiknowledgebysk.blogspot.com/2026/12/vivo-v80-fe-review-price-in-india.html)
 - [CERT-In Apple Warning: Update iPhone to iOS 27.3.1](https://aiknowledgebysk.blogspot.com/2026/12/cert-in-apple-warning-ios-27-3-1-update.html)
