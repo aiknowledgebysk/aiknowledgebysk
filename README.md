@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [Samsung Exynos 2700: 2nm Chip for Galaxy S27](https://aiknowledgebysk.blogspot.com/2026/12/samsung-exynos-2700-2nm-chip-galaxy-s27.html)
 - [Claude Opus 5.6 and Sonnet 5.6: Price, Features](https://aiknowledgebysk.blogspot.com/2026/12/claude-opus-5-6-sonnet-5-6-price-features.html)
 - [How to Turn Off ChatGPT Memory and Delete It](https://aiknowledgebysk.blogspot.com/2026/12/how-to-turn-off-chatgpt-memory-delete.html)
 - [Lava Shark 3 5G Launched in India at Rs 13,999](https://aiknowledgebysk.blogspot.com/2026/12/lava-shark-3-5g-launched-india-price.html)
@@ -132,3 +133,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - [Google Lyria 4: AI Music Model That Edits Like  
+- [Samsung Exynos 2700: 2nm 
