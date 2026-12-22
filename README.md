@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 
 ## Latest articles
 
+- [CERT-In Apple Warning: Update iPhone to iOS 27.3.1](https://aiknowledgebysk.blogspot.com/2026/12/cert-in-apple-warning-ios-27-3-1-update.html)
 - [Kimi K3.2 Flash: Price, 1M Context, Features](https://aiknowledgebysk.blogspot.com/2026/12/kimi-k3-2-flash-price-1m-context-features.html)
 - [Samsung Exynos 2700: 2nm Chip for Galaxy S27](https://aiknowledgebysk.blogspot.com/2026/12/samsung-exynos-2700-2nm-chip-galaxy-s27.html)
 - [Claude Opus 5.6 and Sonnet 5.6: Price, Features](https://aiknowledgebysk.blogspot.com/2026/12/claude-opus-5-6-sonnet-5-6-price-features.html)
