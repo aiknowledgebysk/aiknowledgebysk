@@ -133,4 +133,3 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - [Google Lyria 4: AI Music Model That Edits Like  
-- [Samsung Exynos 2700: 2nm 
