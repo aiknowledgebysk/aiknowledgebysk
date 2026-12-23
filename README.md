@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Samsung HW-Q1000J Soundbar: Sound From Below, Price](https://aiknowledgebysk.blogspot.com/2026/12/samsung-hw-q1000j-soundbar-price-launch.html)
 - [Hy World 3: Tencent AI Builds 3D Worlds From Text](https://aiknowledgebysk.blogspot.com/2026/12/tencent-hy-world-3-ai-3d-world-generator.html)
 - [Pixel 11 Price in India to Rise Rs 15,000 Jan 1](https://aiknowledgebysk.blogspot.com/2026/12/google-pixel-11-price-in-india-hike-january-1.html)
 - [GPT-6.2 Cyber: OpenAI's AI for Finding Exploits](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-6-2-cyber-ai-model.html)
@@ -139,3 +140,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - 
 - [Google Lyria 4: AI Music Model That Edits Like  
+- 
