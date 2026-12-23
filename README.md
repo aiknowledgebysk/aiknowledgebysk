@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Pixel 11 Price in India to Rise Rs 15,000 Jan 1](https://aiknowledgebysk.blogspot.com/2026/12/google-pixel-11-price-in-india-hike-january-1.html)
 - [GPT-6.2 Cyber: OpenAI's AI for Finding Exploits](https://aiknowledgebysk.blogspot.com/2026/12/openai-gpt-6-2-cyber-ai-model.html)
 - [OpenAI Voyager: GPT-Ada for Select Partners](https://aiknowledgebysk.blogspot.com/2026/12/openai-voyager-gpt-ada-select-partners.html)
 - [Vivo V80 FE Review: Price in India, ZEISS Cameras](https://aiknowledgebysk.blogspot.com/2026/12/vivo-v80-fe-review-price-in-india.html)
