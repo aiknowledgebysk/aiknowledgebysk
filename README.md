@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Wobble Speed 5G India Launch: Under Rs 20,000](https://aiknowledgebysk.blogspot.com/2026/12/wobble-speed-5g-india-launch-price.html)
 - [How to Lock WhatsApp Chats With Fingerprint](https://aiknowledgebysk.blogspot.com/2026/12/how-to-lock-whatsapp-chats-fingerprint.html)
 - [Samsung HW-Q1000J Soundbar: Sound From Below, Price](https://aiknowledgebysk.blogspot.com/2026/12/samsung-hw-q1000j-soundbar-price-launch.html)
 - [Hy World 3: Tencent AI Builds 3D Worlds From Text](https://aiknowledgebysk.blogspot.com/2026/12/tencent-hy-world-3-ai-3d-world-generator.html)
