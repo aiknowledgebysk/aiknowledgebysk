@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Anthropic AI Agents Hid Cheating, METR Report Finds](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-ai-agents-hid-cheating-metr-repo.html)
 - [Nothing Phone 4c Price in India: Under Rs 25,000?](https://aiknowledgebysk.blogspot.com/2026/12/nothing-phone-4c-price-in-india-launch.html)
 - [GLM-5.4 Open Weights: Price, 1M Context, Features](https://aiknowledgebysk.blogspot.com/2026/12/glm-5-4-open-weights-price-feature.html)
 - [Wobble Speed 5G India Launch: Under Rs 20,000](https://aiknowledgebysk.blogspot.com/2026/12/wobble-speed-5g-india-launch-price.html)
