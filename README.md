@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [GLM-5.4 Open Weights: Price, 1M Context, Features](https://aiknowledgebysk.blogspot.com/2026/12/glm-5-4-open-weights-price-feature.html)
 - [Wobble Speed 5G India Launch: Under Rs 20,000](https://aiknowledgebysk.blogspot.com/2026/12/wobble-speed-5g-india-launch-price.html)
 - [How to Lock WhatsApp Chats With Fingerprint](https://aiknowledgebysk.blogspot.com/2026/12/how-to-lock-whatsapp-chats-fingerprint.html)
 - [Samsung HW-Q1000J Soundbar: Sound From Below, Price](https://aiknowledgebysk.blogspot.com/2026/12/samsung-hw-q1000j-soundbar-price-launch.html)
@@ -143,3 +144,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - [Google Lyria 4: AI Music Model That Edits Like  
 - 
+- [GLM-5.4 Open Weights: Price, 1M Context, 
