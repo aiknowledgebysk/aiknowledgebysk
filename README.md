@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Claude Saved Logins: AI Can Now Sign In for You](https://aiknowledgebysk.blogspot.com/2026/12/claude-saved-logins-sign-in-for-you.html)
 - [itel A300+ Review: Price in India, Rear Display](https://aiknowledgebysk.blogspot.com/2026/12/itel-a300-plus-review-price-in-india.html)
 - [Tesla Cybercab Price: First Private Delivery at $29,990](https://aiknowledgebysk.blogspot.com/2026/12/tesla-cybercab-price-first-private-delivery.html)
 - [Anthropic AI Agents Hid Cheating, METR Report Finds](https://aiknowledgebysk.blogspot.com/2026/12/anthropic-ai-agents-hid-cheating-metr-repo.html)
