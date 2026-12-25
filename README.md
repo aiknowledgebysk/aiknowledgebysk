@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Meta Smart Glasses Ban: Netherlands Court Stops Sales](https://aiknowledgebysk.blogspot.com/2026/12/meta-smart-glasses-ban-netherlands.html)
 - [How to Use Gemini Live on Android and iPhone](https://aiknowledgebysk.blogspot.com/2026/12/how-to-use-gemini-live-.html)
 - - [WhatsApp Post-Quantum Encryption: No Setting Needed](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-post-quantum-encryption-rollout.html)
 - [ChatGPT Sound Generation: Make Music and Effects](https://aiknowledgebysk.blogspot.com/2026/12/chatgpt-sound-generation-music-effects.html)
@@ -155,3 +156,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - [Google Lyria 4: AI Music Model That Edits Like  
   
 - 
+- - 
