@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [ChatGPT Sound Generation: Make Music and Effects](https://aiknowledgebysk.blogspot.com/2026/12/chatgpt-sound-generation-music-effects.html)
 - [Gaganyaan Launch Date: First Crewed Flight in 2028](https://aiknowledgebysk.blogspot.com/2026/12/gaganyaan-launch-date-first-crewed-2028.html)
 - [Grok 4.8 Release Date: Beta After Christmas](https://aiknowledgebysk.blogspot.com/2026/12/grok-48-release-date-beta-after.html)
 - [Claude Saved Logins: AI Can Now Sign In for You](https://aiknowledgebysk.blogspot.com/2026/12/claude-saved-logins-sign-in-for-you.html)
