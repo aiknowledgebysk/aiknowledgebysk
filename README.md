@@ -9,7 +9,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-- [WhatsApp Post-Quantum Encryption: No Setting Needed](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-post-quantum-encryption-rollout.html)
+- [How to Use Gemini Live on Android and iPhone](https://aiknowledgebysk.blogspot.com/2026/12/how-to-use-gemini-live-.html)
+- - [WhatsApp Post-Quantum Encryption: No Setting Needed](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-post-quantum-encryption-rollout.html)
 - [ChatGPT Sound Generation: Make Music and Effects](https://aiknowledgebysk.blogspot.com/2026/12/chatgpt-sound-generation-music-effects.html)
 - [Gaganyaan Launch Date: First Crewed Flight in 2028](https://aiknowledgebysk.blogspot.com/2026/12/gaganyaan-launch-date-first-crewed-2028.html)
 - [Grok 4.8 Release Date: Beta After Christmas](https://aiknowledgebysk.blogspot.com/2026/12/grok-48-release-date-beta-after.html)
@@ -153,3 +154,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 -- 
 - [Google Lyria 4: AI Music Model That Edits Like  
   
+- 
