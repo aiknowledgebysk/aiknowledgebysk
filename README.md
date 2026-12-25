@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Gaganyaan Launch Date: First Crewed Flight in 2028](https://aiknowledgebysk.blogspot.com/2026/12/gaganyaan-launch-date-first-crewed-2028.html)
 - [Grok 4.8 Release Date: Beta After Christmas](https://aiknowledgebysk.blogspot.com/2026/12/grok-48-release-date-beta-after.html)
 - [Claude Saved Logins: AI Can Now Sign In for You](https://aiknowledgebysk.blogspot.com/2026/12/claude-saved-logins-sign-in-for-you.html)
 - [itel A300+ Review: Price in India, Rear Display](https://aiknowledgebysk.blogspot.com/2026/12/itel-a300-plus-review-price-in-india.html)
