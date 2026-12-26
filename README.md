@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [OnePlus N6x 6GB Price in India: Rs 22,999, 7,000mAh](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-n6x-6gb-price-in-india-22999.html)
 - [Tencent Hy4.1 Flash: 220B Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2026/12/tencent-hy41-flash-open-ai-model-220b.html)
 - [Power Bank in Flight 2027: 100Wh Limit Explained](https://aiknowledgebysk.blogspot.com/2026/12/power-bank-in-flight-2027-100wh-limit.html)
 - [Ling-3.3-flash: 560B Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2026/12/ling-3-3-flash-open-ai-model-560b.html)
