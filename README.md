@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Ling-3.3-flash: 560B Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2026/12/ling-3-3-flash-open-ai-model-560b.html)
 - [Meta Smart Glasses Ban: Netherlands Court Stops Sales](https://aiknowledgebysk.blogspot.com/2026/12/meta-smart-glasses-ban-netherlands.html)
 - [How to Use Gemini Live on Android and iPhone](https://aiknowledgebysk.blogspot.com/2026/12/how-to-use-gemini-live-.html)
 - - [WhatsApp Post-Quantum Encryption: No Setting Needed](https://aiknowledgebysk.blogspot.com/2026/12/whatsapp-post-quantum-encryption-rollout.html)
