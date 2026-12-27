@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [ETA-RL-27B: Open Robot AI Model, 76% on Unseen Tasks](https://aiknowledgebysk.blogspot.com/2026/12/eta-rl-27b-open-robot-ai-model.html)
 - [New York Data Center Law: 70% Renewable by 2040](https://aiknowledgebysk.blogspot.com/2026/12/new-york-data-center-law-70-percent-renewable.html)
 - [Gabit Band Review: Price in India, 18-Day Battery](https://aiknowledgebysk.blogspot.com/2026/12/blog-post_26.html)
 - [OnePlus N6x 6GB Price in India: Rs 22,999, 7,000mAh](https://aiknowledgebysk.blogspot.com/2026/12/oneplus-n6x-6gb-price-in-india-22999.html)
@@ -165,3 +166,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - - 
 - [Power Bank in Flight 2027: 
 - 
+- [ETA-RL-27B: Open Robot 
