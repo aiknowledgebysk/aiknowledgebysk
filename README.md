@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Gemini Cryptanalysis Safeguards: Google Blocks](https://aiknowledgebysk.blogspot.com/2026/12/gemini-cryptanalysis-safeguards-encryption.html)
 - [Tesla FSD v15.2: Start Driving With Grok Voice](https://aiknowledgebysk.blogspot.com/2026/12/tesla-fsd-v15-2-grok-voice-control.html)
 - [How to Turn On WhatsApp Two-Step Verification](https://aiknowledgebysk.blogspot.com/2026/12/how-to-turn-on-whatsapp-.html)
 - [Honor X90 Pro Max: 13,500mAh Battery, Jan 4 Launch](https://aiknowledgebysk.blogspot.com/2026/12/honor-x90-pro-max-launch-date-battery.html)
@@ -173,3 +174,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 
 - [ETA-RL-27B: Open Robot 
  
+- 
