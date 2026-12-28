@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Vivo X300 Pro Review: Price in India, 200MP Camera](https://aiknowledgebysk.blogspot.com/2026/12/vivo-x300-pro-review-price-in-india.html)
 - [Geely 72-Satellite Network Complete After Sea Launch](https://aiknowledgebysk.blogspot.com/2026/12/geely-72-satellite-network-complete-sea-launch.html)
 - [Gemini Cryptanalysis Safeguards: Google Blocks](https://aiknowledgebysk.blogspot.com/2026/12/gemini-cryptanalysis-safeguards-encryption.html)
 - [Tesla FSD v15.2: Start Driving With Grok Voice](https://aiknowledgebysk.blogspot.com/2026/12/tesla-fsd-v15-2-grok-voice-control.html)
