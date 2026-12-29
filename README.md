@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Vivo T6 Lite 5G India Launch Teased: 6,500mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/vivo-t6-lite-5g-india-launch-price.html)
 - [India Trillion Parameter AI Model: Govt Backs 2 Players](https://aiknowledgebysk.blogspot.com/2026/12/india-trillion-parameter-ai-model.html)
 - [Samsung ISOCELL HPU: 200MP Sensor, 4x Zoom](https://aiknowledgebysk.blogspot.com/2026/12/samsung-isocell-hpu-200mp-camera-sensor.html)
 - [Vivo X300 Pro Review: Price in India, 200MP Camera](https://aiknowledgebysk.blogspot.com/2026/12/vivo-x300-pro-review-price-in-india.html)
