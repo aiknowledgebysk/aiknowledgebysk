@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Telegram TinyASR: 35MB AI Voice Model, 75 Languages](https://aiknowledgebysk.blogspot.com/2026/12/telegram-tinyasr-open-ai-voice-model.html)
 - [Codex Cloud: Build iPhone Apps From Your iPhone](https://aiknowledgebysk.blogspot.com/2026/12/openai-codex-cloud-iphone-app-preview.html)
 - - [How to Back Up WhatsApp Chats to Google Drive](https://aiknowledgebysk.blogspot.com/2026/12/how-to-back-up-whatsapp-chats.html)
 - [Vivo T6 Lite 5G India Launch Teased: 6,500mAh Battery](https://aiknowledgebysk.blogspot.com/2026/12/vivo-t6-lite-5g-india-launch-price.html)
