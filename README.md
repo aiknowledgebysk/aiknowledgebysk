@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Gemini 4 Code Stolen: Google Confirms Christmas Hack](https://aiknowledgebysk.blogspot.com/2026/12/blog-post_850.html)
 - [Realme Watch 5 Review: Price in India, GPS, Battery](https://aiknowledgebysk.blogspot.com/2026/12/blog-post_30.html)
 - - [Redmi A8 Pro 5G Launch Date in India: 11 January](https://aiknowledgebysk.blogspot.com/2026/12/redmi-a8-pro-5g-launch-date-in-india.html)
 - [Telegram TinyASR: 35MB AI Voice Model, 75 Languages](https://aiknowledgebysk.blogspot.com/2026/12/telegram-tinyasr-open-ai-voice-model.html)
@@ -185,3 +186,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - [ETA-RL-27B: Open Robot 
  
 - 
+- [Gemini 4 Code 
