@@ -9,7 +9,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-- [Biggest AI Launches of 2026: The Year in Review](https://aiknowledgebysk.blogspot.com/2026/12/biggest-ai-launches-of-2026.html)
+- [Grok 5 Beta Opens to Select Users: No Release Date](https://aiknowledgebysk.blogspot.com/2026/12/grok-5-beta-select-users-release-date.html)
+- - [Biggest AI Launches of 2026: The Year in Review](https://aiknowledgebysk.blogspot.com/2026/12/biggest-ai-launches-of-2026.html)
 - [Samsung Galaxy S27 Launch Date Leaked: February 17](https://aiknowledgebysk.blogspot.com/2026/12/samsung-galaxy-s27-launch-date-february-17.html)
 - [Oracle Borrows $15.7B for OpenAI Jalapeno Chips](https://aiknowledgebysk.blogspot.com/2026/12/oracle-broadcom-loan-openai-jalapeno-chips.html)
 - [Gemini 4 Code Stolen: Google Confirms Christmas Hack](https://aiknowledgebysk.blogspot.com/2026/12/blog-post_850.html)
