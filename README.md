@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [River-1-Base: 2.66T Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2027/01/river-1-base-open-ai-model.html)
 - [How to Recover Deleted Photos From Google Photos](https://aiknowledgebysk.blogspot.com/2027/01/blog-post.html)
 - [Vivo Y700 Pro Max: 12,300mAh Battery, 800 Drops](https://aiknowledgebysk.blogspot.com/2027/01/vivo-y700-pro-max-12300mah-battery-launch.html)
 - [Qwen-Audio-4: Alibaba Voice AI, 153 Languages](https://aiknowledgebysk.blogspot.com/2027/01/qwen-audio-4-alibaba-voice-ai-price.html)
