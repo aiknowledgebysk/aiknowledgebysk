@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Vivo Y700 Pro Max: 12,300mAh Battery, 800 Drops](https://aiknowledgebysk.blogspot.com/2027/01/vivo-y700-pro-max-12300mah-battery-launch.html)
 - [Qwen-Audio-4: Alibaba Voice AI, 153 Languages](https://aiknowledgebysk.blogspot.com/2027/01/qwen-audio-4-alibaba-voice-ai-price.html)
 - [Grok 5 Beta Opens to Select Users: No Release Date](https://aiknowledgebysk.blogspot.com/2026/12/grok-5-beta-select-users-release-date.html)
 - - [Biggest AI Launches of 2026: The Year in Review](https://aiknowledgebysk.blogspot.com/2026/12/biggest-ai-launches-of-2026.html)
