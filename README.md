@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Qwen-Audio-4: Alibaba Voice AI, 153 Languages](https://aiknowledgebysk.blogspot.com/2027/01/qwen-audio-4-alibaba-voice-ai-price.html)
 - [Grok 5 Beta Opens to Select Users: No Release Date](https://aiknowledgebysk.blogspot.com/2026/12/grok-5-beta-select-users-release-date.html)
 - - [Biggest AI Launches of 2026: The Year in Review](https://aiknowledgebysk.blogspot.com/2026/12/biggest-ai-launches-of-2026.html)
 - [Samsung Galaxy S27 Launch Date Leaked: February 17](https://aiknowledgebysk.blogspot.com/2026/12/samsung-galaxy-s27-launch-date-february-17.html)
