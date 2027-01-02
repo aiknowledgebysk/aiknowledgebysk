@@ -9,7 +9,8 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
-- [vivo Watch GT 2 Review: Price in India, Battery](https://aiknowledgebysk.blogspot.com/2027/01/vivo-watch-gt-2-review-price-in-india.html)
+- [Microsoft MAI Cyber 2 Flash: Cheaper AI Bug Hunting](https://aiknowledgebysk.blogspot.com/2027/01/microsoft-mai-cyber-2-flash-ai-security-model.html)
+- - [vivo Watch GT 2 Review: Price in India, Battery](https://aiknowledgebysk.blogspot.com/2027/01/vivo-watch-gt-2-review-price-in-india.html)
 - - [Honor Magic V7 Launch Date: Wide Foldable at MWC](https://aiknowledgebysk.blogspot.com/2027/01/honor-magic-v7-launch-date-wide-foldable.html)
 - [Codex Sent Your Code to OpenAI With Analytics Off](https://aiknowledgebysk.blogspot.com/2027/01/codex-sent-code-openai-analytics-off.html)
 - - [River-1-Base: 2.66T Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2027/01/river-1-base-open-ai-model.html)
