@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
 - 💬 Ask me about AI basics and the blog
 
 ## Latest articles
+- [Honor Magic V7 Launch Date: Wide Foldable at MWC](https://aiknowledgebysk.blogspot.com/2027/01/honor-magic-v7-launch-date-wide-foldable.html)
 - [Codex Sent Your Code to OpenAI With Analytics Off](https://aiknowledgebysk.blogspot.com/2027/01/codex-sent-code-openai-analytics-off.html)
 - - [River-1-Base: 2.66T Open AI Model, 1M Context](https://aiknowledgebysk.blogspot.com/2027/01/river-1-base-open-ai-model.html)
 - [How to Recover Deleted Photos From Google Photos](https://aiknowledgebysk.blogspot.com/2027/01/blog-post.html)
@@ -196,3 +197,4 @@ Welcome to my GitHub profile! I write **AI Knowledge By SK**, a blog sharing sim
  
 - 
 - [Gemini 4 Code 
+- [Honor Magic V7 Launch Date: 
